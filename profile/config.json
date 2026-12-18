@@ -1,0 +1,213 @@
+{
+  "username": "jdseguraz",
+  "headerName": "DAVID",
+  "fullName": "David Segura",
+  "role": "Full stack developer building thoughtful digital products",
+  "location": "Colombia · Remote",
+  "avatar": {
+    "file": "avatar.png",
+    "crop": {
+      "left": 320,
+      "top": 70,
+      "size": 640
+    }
+  },
+  "about": [
+    {
+      "message": "shipping EMI dispatch console for the EstudIA x EAFIT challenge",
+      "date": "today"
+    },
+    {
+      "message": "building a cattle management app for the family farm",
+      "date": "this week"
+    },
+    {
+      "message": "redesigned jdseguraz.com with Next.js 16 and next-intl",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "init: full stack developer at Negocios Nex",
+      "date": "Jun 2022"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Vue.js",
+      "icon": "vuedotjs"
+    },
+    {
+      "name": "Nuxt",
+      "icon": "nuxt"
+    },
+    {
+      "name": "Laravel",
+      "icon": "laravel"
+    },
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Dart",
+      "icon": "dart"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "Claude",
+      "icon": "claude"
+    }
+  ],
+  "projects": [
+    {
+      "name": "my-portafolio",
+      "url": "https://github.com/jdseguraz/my-portafolio",
+      "description": "My portfolio at jdseguraz.com: poster-style hero, projects gallery and dark/light themes.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "i18n",
+        "Vitest"
+      ]
+    },
+    {
+      "name": "aforix",
+      "url": "https://github.com/jdseguraz/aforix_bootcamp_solution",
+      "description": "Real-time space occupancy classification with computer vision for staffing decisions.",
+      "language": "TypeScript",
+      "tags": [
+        "TensorFlow.js",
+        "Next.js",
+        "Real-time"
+      ]
+    },
+    {
+      "name": "agiltech-landing",
+      "url": "https://github.com/jdseguraz/Agiltech_landings",
+      "description": "Marketing site for a BusinessTech consultancy: AI, web apps, mobile and automation.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Framer Motion"
+      ]
+    },
+    {
+      "name": "guardian-kids",
+      "url": "https://github.com/jdseguraz/guardian_kids_app_ciber_paz_hackaton",
+      "description": "Child online-safety app built for the Ciber Paz hackathon.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Hackathon",
+        "Mobile"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://jdseguraz.com",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/jdseguraz",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/david-segura-zabala/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:jdsegurazabala@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#F6F6FE",
+      "border": "#DCDCF4",
+      "text": "#0E0E2A",
+      "muted": "#5F5F86",
+      "squares": [
+        "#E7E7F8",
+        "#C9C9FB",
+        "#9C9DF9",
+        "#5B5CF6",
+        "#3A30C6"
+      ]
+    },
+    "dark": {
+      "bg": "#0A0A16",
+      "border": "#1E1E3C",
+      "text": "#F4F4FE",
+      "muted": "#9C9CC6",
+      "squares": [
+        "#15152A",
+        "#24226A",
+        "#3A39B0",
+        "#5B5CF6",
+        "#9091FF"
+      ]
+    },
+    "languageColors": {
+      "light": [
+        "#5B5CF6",
+        "#22B8D4",
+        "#8B6BF0",
+        "#3A30C6",
+        "#9C9DF9",
+        "#C9C9FB"
+      ],
+      "dark": [
+        "#5B5CF6",
+        "#22D3EE",
+        "#A78BFA",
+        "#9091FF",
+        "#3A39B0",
+        "#24226A"
+      ]
+    }
+  }
+}
