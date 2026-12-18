@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-dark.svg"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-light.svg" width="49%" alt="GitHub stats, last 12 months: 125 commits, 1 pull requests, 1 issues, 0 stars, 10 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-dark.svg"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-light.svg" width="49%" alt="GitHub stats, last 12 months: 126 commits, 1 pull requests, 1 issues, 0 stars, 10 public repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/languages-dark.svg"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 48%, TypeScript 33%, CSS 7%, Dart 5%, HTML 2%, Other 5%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg" width="100%" alt="133 contributions in the last year. Current streak 5 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg" width="100%" alt="134 contributions in the last year. Current streak 5 days, longest streak 5 days"></picture>
 </p>
 
 <p align="center">
