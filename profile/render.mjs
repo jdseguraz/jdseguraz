@@ -672,11 +672,15 @@ const CARDS = [
 await mkdir(cardsDir, { recursive: true });
 for (const f of await readdir(cardsDir)) if (f.endsWith('.svg')) await rm(join(cardsDir, f));
 
+// Content hash per file: README image URLs change whenever a card changes, so
+// GitHub's CDN and browsers can't keep showing a stale version.
+const versions = {};
 for (const card of CARDS) {
   for (const theme of THEMES) {
     const c = makeCtx(theme, card.T);
     const svg = await finish({ c, w: card.w, h: card.h, alt: card.alt, body: card.build(c), usesData: card.usesData });
     await writeFile(join(cardsDir, `${card.name}-${theme}.svg`), svg);
+    versions[`${card.name}-${theme}`] = sha(svg).slice(0, 10);
   }
 }
 
@@ -686,8 +690,8 @@ const byName = Object.fromEntries(CARDS.map((card) => [card.name, card]));
 const pic = (name, width) => {
   const card = byName[name];
   const img =
-    `<picture><source media="(prefers-color-scheme: dark)" srcset="${RAW_BASE}/${name}-dark.svg">` +
-    `<img src="${RAW_BASE}/${name}-light.svg" width="${width}" alt="${esc(card.alt)}"></picture>`;
+    `<picture><source media="(prefers-color-scheme: dark)" srcset="${RAW_BASE}/${name}-dark.svg?v=${versions[`${name}-dark`]}">` +
+    `<img src="${RAW_BASE}/${name}-light.svg?v=${versions[`${name}-light`]}" width="${width}" alt="${esc(card.alt)}"></picture>`;
   return card.url ? `<a href="${esc(card.url)}">${img}</a>` : img;
 };
 
