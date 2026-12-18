@@ -7,9 +7,9 @@
   "avatar": {
     "file": "avatar.png",
     "crop": {
-      "left": 320,
-      "top": 70,
-      "size": 640
+      "left": 237,
+      "top": 15,
+      "size": 780
     }
   },
   "about": [
