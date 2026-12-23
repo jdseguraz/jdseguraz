@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-dark.svg?v=4b57cd38fd"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-light.svg?v=bcb6b3fce3" width="49%" alt="GitHub stats, last 12 months: 166 commits, 1 pull requests, 1 issues, 0 stars, 11 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-dark.svg?v=e334a78682"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/stats-light.svg?v=0df40b2611" width="49%" alt="GitHub stats, last 12 months: 174 commits, 2 pull requests, 1 issues, 0 stars, 11 public repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/languages-dark.svg?v=21fea2684c"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/languages-light.svg?v=275f941ab4" width="49%" alt="Languages: JavaScript 52%, TypeScript 35%, CSS 4%, Dart 3%, PLpgSQL 2%, Other 4%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg?v=751184ae94"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg?v=33f4234cab" width="100%" alt="175 contributions in the last year. Current streak 1 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg?v=fe9292b201"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg?v=ca2f14a29c" width="100%" alt="184 contributions in the last year. Current streak 2 days, longest streak 5 days"></picture>
 </p>
 
 <p align="center">
