@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg?v=323f41a2b0"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg?v=e6636e48f9" width="100%" alt="184 contributions in the last year. Current streak 0 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-dark.svg?v=3877bf978e"><img src="https://raw.githubusercontent.com/jdseguraz/jdseguraz/main/profile/cards/streak-light.svg?v=7fddf1eae2" width="100%" alt="184 contributions in the last year. Current streak 0 days, longest streak 5 days"></picture>
 </p>
 
 <p align="center">
